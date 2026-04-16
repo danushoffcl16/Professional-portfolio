@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DHANA SINGH M | Aspiring Software Developer</title>
+
+  <!-- Fonts: DM Serif Display (headings) + Poppins (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Poppins:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap"
+    rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Custom cursor -->
+  <div class="cursor-dot" id="cursor-dot"></div>
+  <div class="cursor-ring" id="cursor-ring"></div>
+
+  <!-- ─────────────── NAVBAR ─────────────── -->
+  <nav class="navbar" id="navbar">
+    <a href="#home" class="nav-brand">
+      <span class="brand-bracket">{</span>
+      <span class="brand-name">DHANA SINGH M</span>
+      <span class="brand-bracket">}</span>
+    </a>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#home" class="nav-link active">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#education" class="nav-link">Education</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+
+    <a href="resume.pdf" class="btn-resume" download>
+      <i class="fas fa-download"></i>
+      <span>Resume</span>
+    </a>
+
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ─────────────── HERO ─────────────── -->
+  <section id="home" class="section hero">
+    <!-- Dot-grid noise background -->
+    <div class="hero-grid-bg"></div>
+
+    <!-- Ambient glow orbs -->
+    <div class="orb orb-a"></div>
+    <div class="orb orb-b"></div>
+    <div class="orb orb-c"></div>
+
+    <div class="hero-inner">
+      <div class="hero-meta">
+        <span class="hero-tag"><i class="fas fa-map-marker-alt"></i> India &nbsp;·&nbsp; Open to Work</span>
+      </div>
+
+      <h1 class="hero-heading">
+        <span class="line-reveal">Hi, I'm</span>
+        <span class="line-reveal hero-name-big">DHANA SINGH M</span>
+      </h1>
+
+      <div class="hero-role">
+        <span class="role-static">Aspiring&nbsp;</span>
+        <span class="role-typed" id="typed-text"></span>
+        <span class="type-cursor">|</span>
+      </div>
+
+      <p class="hero-desc">
+        A passionate Computer Science student building intelligent systems at the
+        intersection of <em>AI</em>, <em>Python</em>, and <em>real-time technology</em>.
+        Turning ambitious ideas into working software.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#projects" class="btn-primary">
+          View Projects <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="#contact" class="btn-outline">
+          Get in Touch
+        </a>
+      </div>
+
+      <!-- Stat strip -->
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">3+</span>
+          <span class="stat-lbl">Projects</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">7</span>
+          <span class="stat-lbl">Skills</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">B.Sc</span>
+          <span class="stat-lbl">CS + AI</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating code snippet decoration -->
+    <div class="code-card reveal-right">
+      <div class="cc-header">
+        <span class="cc-dot cc-red"></span>
+        <span class="cc-dot cc-yellow"></span>
+        <span class="cc-dot cc-green"></span>
+        <span class="cc-title">DHANA SINGH M.py</span>
+      </div>
+      <div class="cc-body">
+        <div class="cc-line"><span class="kw">class</span> <span class="cls">DHANA SINGH M</span>:</div>
+        <div class="cc-line cc-indent"><span class="kw">def</span> <span class="fn">__init__</span>(self):</div>
+        <div class="cc-line cc-indent2"><span class="var">self</span>.passion = <span class="str">"AI & Python"</span>
+        </div>
+        <div class="cc-line cc-indent2"><span class="var">self</span>.goal = <span class="str">"Build impact"</span>
+        </div>
+        <div class="cc-line cc-indent2"><span class="var">self</span>.open_to_work = <span class="kw">True</span></div>
+        <div class="cc-line">&nbsp;</div>
+        <div class="cc-line cc-indent"><span class="kw">def</span> <span class="fn">solve</span>(self, problem):</div>
+        <div class="cc-line cc-indent2"><span class="kw">return</span> <span class="str">"elegant solution"</span></div>
+      </div>
+    </div>
+
+    <div class="scroll-cue">
+      <span>Scroll</span>
+      <div class="scroll-line">
+        <div class="scroll-dot"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────────── ABOUT ─────────────── -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-eyebrow reveal">About Me</div>
+      <h2 class="section-title reveal">Driven by <em>curiosity</em>,<br />powered by <em>code</em>.</h2>
+
+      <div class="about-layout">
+        <!-- Visual side -->
+        <div class="about-visual reveal">
+          <div class="av-ring-outer">
+            <div class="av-ring-inner">
+              <div class="av-avatar">
+                <i class="fas fa-code"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="av-badges">
+            <div class="badge"><i class="fas fa-brain"></i> AI Enthusiast</div>
+            <div class="badge"><i class="fab fa-python"></i> Python Dev</div>
+            <div class="badge"><i class="fas fa-camera"></i> Computer Vision</div>
+            <div class="badge"><i class="fas fa-bolt"></i> Real-Time Systems</div>
+          </div>
+        </div>
+
+        <!-- Text side -->
+        <div class="about-text reveal">
+          <p>
+            I'm <strong>DHANA SINGH M</strong>, a Computer Science student specialising in
+            <strong>Artificial Intelligence</strong> at PPG College of Arts and Science.
+            My journey into tech began with a simple question: <em>"How can machines learn?"</em>
+            — and that curiosity has never stopped growing.
+          </p>
+          <p>
+            I love crafting <strong>real-time, intelligent systems</strong> — from facial
+            recognition pipelines to eye-gaze-controlled interfaces. My primary weapon of
+            choice is <strong>Python</strong>, and I pair it with cutting-edge libraries
+            like OpenCV, MediaPipe, and YOLO to build things that actually matter.
+          </p>
+          <p>
+            When I'm not coding, you'll find me reading AI research papers or exploring
+            new frameworks. My goal is simple: write clean, meaningful code that makes
+            a real-world difference.
+          </p>
+
+          <div class="about-highlights">
+            <div class="ahl"><i class="fas fa-check-circle"></i> Strong foundation in ML & Computer Vision</div>
+            <div class="ahl"><i class="fas fa-check-circle"></i> Hands-on experience with real-time projects</div>
+            <div class="ahl"><i class="fas fa-check-circle"></i> Collaborative, growth-focused mindset</div>
+            <div class="ahl"><i class="fas fa-check-circle"></i> Passionate about elegant, efficient code</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────────── EDUCATION ─────────────── -->
+  <section id="education" class="section section-alt">
+    <div class="container">
+      <div class="section-eyebrow reveal">Academic Path</div>
+      <h2 class="section-title reveal">Education &amp; <em>Qualifications</em></h2>
+
+      <div class="edu-timeline">
+
+        <!-- Entry 1 — Current -->
+        <div class="edu-item reveal">
+          <div class="edu-marker">
+            <div class="edu-dot active-dot">
+              <i class="fas fa-graduation-cap"></i>
+            </div>
+            <div class="edu-line"></div>
+          </div>
+          <div class="edu-card active-card">
+            <div class="edu-card-top">
+              <div class="edu-badge-pill current-pill">Current</div>
+              <span class="edu-year">2023 — 2026</span>
+            </div>
+            <h3 class="edu-degree">B.Sc Computer Science with Artificial Intelligence</h3>
+            <div class="edu-institution">
+              <i class="fas fa-university"></i>
+              PPG College of Arts and Science
+            </div>
+            <p class="edu-desc">
+              Pursuing a specialised degree blending core Computer Science fundamentals
+              with advanced Artificial Intelligence coursework. Deep-diving into Machine
+              Learning algorithms, Neural Networks, Data Structures, Web Development,
+              and intelligent systems design.
+            </p>
+            <div class="edu-subjects">
+              <span>AI & Machine Learning</span>
+              <span>Data Structures</span>
+              <span>Web Development</span>
+              <span>Neural Networks</span>
+              <span>Python Programming</span>
+              <span>Database Systems</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Entry 2 — 12th -->
+        <div class="edu-item reveal">
+          <div class="edu-marker">
+            <div class="edu-dot">
+              <i class="fas fa-school"></i>
+            </div>
+          </div>
+          <div class="edu-card">
+            <div class="edu-card-top">
+              <div class="edu-badge-pill completed-pill">Completed</div>
+              <span class="edu-year">2021 — 2023</span>
+            </div>
+            <h3 class="edu-degree">Higher Secondary (12th Grade)</h3>
+            <div class="edu-institution">
+              <i class="fas fa-building-columns"></i>
+              Shri K.K.Naidu Matriculation Higher Secondary School
+            </div>
+            <p class="edu-desc">
+              Completed higher secondary education with a strong focus on
+              <strong>Computer Science</strong> and <strong>Mathematics</strong>,
+              building the analytical and logical thinking foundation that drives
+              my passion for programming and problem solving.
+            </p>
+            <div class="edu-subjects">
+              <span>Computer Science</span>
+              <span>Mathematics</span>
+              <span>Physics</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────────── SKILLS ─────────────── -->
+  <section id="skills" class="section">
+    <div class="container">
+      <div class="section-eyebrow reveal">Tech Stack</div>
+      <h2 class="section-title reveal">Skills &amp; <em>Proficiency</em></h2>
+
+      <div class="skills-grid">
+
+        <div class="skill-card reveal">
+          <div class="sc-icon" style="--ic:#3572A5"><i class="fab fa-python"></i></div>
+          <div class="sc-info">
+            <div class="sc-row">
+              <span class="sc-name">Python</span>
+              <span class="sc-pct">88%</span>
+            </div>
+            <div class="sc-track">
+              <div class="sc-bar" data-width="88"></div>
+            </div>
+            <span class="sc-label">Primary Language</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="sc-icon" style="--ic:#f89820"><i class="fab fa-java"></i></div>
+          <div class="sc-info">
+            <div class="sc-row">
+              <span class="sc-name">Java</span>
+              <span class="sc-pct">75%</span>
+            </div>
+            <div class="sc-track">
+              <div class="sc-bar" data-width="75"></div>
+            </div>
+            <span class="sc-label">OOP & Backend</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="sc-icon" style="--ic:#e34c26"><i class="fab fa-html5"></i></div>
+          <div class="sc-info">
+            <div class="sc-row">
+              <span class="sc-name">HTML5</span>
+              <span class="sc-pct">90%</span>
+            </div>
+            <div class="sc-track">
+              <div class="sc-bar" data-width="90"></div>
+            </div>
+            <span class="sc-label">Web Structure</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="sc-icon" style="--ic:#264de4"><i class="fab fa-css3-alt"></i></div>
+          <div class="sc-info">
+            <div class="sc-row">
+              <span class="sc-name">CSS3</span>
+              <span class="sc-pct">82%</span>
+            </div>
+            <div class="sc-track">
+              <div class="sc-bar" data-width="82"></div>
+            </div>
+            <span class="sc-label">Styling & Layout</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="sc-icon" style="--ic:#f0db4f"><i class="fab fa-js-square"></i></div>
+          <div class="sc-info">
+            <div class="sc-row">
+              <span class="sc-name">JavaScript</span>
+              <span class="sc-pct">78%</span>
+            </div>
+            <div class="sc-track">
+              <div class="sc-bar" data-width="78"></div>
+            </div>
+            <span class="sc-label">Interactivity</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="sc-icon" style="--ic:#f05032"><i class="fab fa-git-alt"></i></div>
+          <div class="sc-info">
+            <div class="sc-row">
+              <span class="sc-name">Git</span>
+              <span class="sc-pct">80%</span>
+            </div>
+            <div class="sc-track">
+              <div class="sc-bar" data-width="80"></div>
+            </div>
+            <span class="sc-label">Version Control</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="sc-icon" style="--ic:#e0e0e0"><i class="fab fa-github"></i></div>
+          <div class="sc-info">
+            <div class="sc-row">
+              <span class="sc-name">GitHub</span>
+              <span class="sc-pct">83%</span>
+            </div>
+            <div class="sc-track">
+              <div class="sc-bar" data-width="83"></div>
+            </div>
+            <span class="sc-label">Collaboration</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────────── PROJECTS ─────────────── -->
+  <section id="projects" class="section section-alt">
+    <div class="container">
+      <div class="section-eyebrow reveal">Portfolio</div>
+      <h2 class="section-title reveal">Featured <em>Projects</em></h2>
+
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <div class="project-card reveal">
+          <div class="project-glow"></div>
+          <div class="project-number">01</div>
+          <div class="project-icon-wrap">
+            <i class="fas fa-user-check"></i>
+          </div>
+          <div class="project-body">
+            <h3>Sign Language Translator</h3>
+            <p>
+              A real-time sign language recognition system that converts hand gestures
+              into readable text using computer vision and deep learning. The system
+              captures live video input, detects hand movements, and translates them
+              into meaningful words to assist communication for the hearing impaired..
+            </p>
+            <div class="project-tags">
+              <span>Python</span><span>OpenCV</span><span>face_recognition</span><span>CSV</span>
+            </div>
+          </div>
+          <div class="project-links" style="gap: 16px;">
+            <a href="https://github.com/danushoffcl16/ai-interview-system" target="_blank" class="project-link">
+              <i class="fab fa-github"></i> Code
+            </a>
+            <a href="#" class="project-link primary"><i class="fas fa-external-link-alt"></i> Demo</a>
+          </div>
+        </div>
+        <!-- Project 2 -->
+        <div class="project-card reveal">
+          <div class="project-glow"></div>
+          <div class="project-number">02</div>
+          <div class="project-icon-wrap">
+            <i class="fas fa-traffic-light"></i>
+          </div>
+          <div class="project-body">
+            <h3>Ai Interview System</h3>
+            <p>
+              An AI-powered interview system that analyzes candidate responses in real time.
+              It evaluates speech, facial expressions, and confidence levels to provide
+              intelligent feedback and scoring. Designed to simulate real interview environments
+              using machine learning and computer vision techniques.
+            </p>
+            <div class="project-tags">
+              <span>Python</span>
+              <span>Machine Learning</span>
+              <span>OpenCV</span>
+              <span>Speech Recognition</span>
+            </div>
+          </div>
+          <div class="project-links" style="gap: 16px;">
+            <a href="https://github.com/danushoffcl16/ai-interview-system" target="_blank" class="project-link">
+              <i class="fab fa-github"></i> Code
+            </a>
+            <a href="#" class="project-link primary"><i class="fas fa-external-link-alt"></i> Demo</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────────── CONTACT ─────────────── -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-eyebrow reveal">Let's Talk</div>
+      <h2 class="section-title reveal">Get in <em>Touch</em></h2>
+
+      <div class="contact-layout">
+
+        <!-- Info panel -->
+        <div class="contact-info reveal">
+          <p>
+            I'm always open to discussing new projects, internship opportunities,
+            or just a conversation about AI and tech. Drop me a message!
+          </p>
+
+          <div class="contact-details">
+            <div class="cd-item">
+              <div class="cd-icon"><i class="fas fa-envelope"></i></div>
+              <div class="cd-text">
+                <span class="cd-label">Email</span>
+                <span class="cd-value">dhanasinghmanickam.cbe@gmail.com</span>
+              </div>
+            </div>
+            <div class="cd-item">
+              <div class="cd-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div class="cd-text">
+                <span class="cd-label">Location</span>
+                <span class="cd-value">Coimbatore,Tamil Nadu</span>
+              </div>
+            </div>
+            <div class="cd-item">
+              <div class="cd-icon"><i class="fas fa-graduation-cap"></i></div>
+              <div class="cd-text">
+                <span class="cd-label">College</span>
+                <span class="cd-value">PPG College of Arts and Science</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-links">
+            <a href="https://github.com/danushoffcl16" target="_blank" rel="noopener noreferrer"
+              class="social-btn github" aria-label="GitHub">
+              <i class="fab fa-github"></i>
+              <span>GitHub</span>
+            </a>
+            <a href="https://www.linkedin.com/in/dhana-singh-m-3749a0393" target="_blank" class="social-btn linkedin"
+              aria-label="LinkedIn">
+              <i class="fab fa-linkedin-in"></i>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- ========== CONTACT ========== -->
+        <section class="section section-alt" id="contact">
+          <div class="container">
+            <div class="section-tag reveal">Get In Touch</div>
+            <h2 class="section-title reveal">Let's <span class="gradient-text">Connect</span></h2>
+
+            <div class="contact-grid">
+
+              <!-- Contact Form -->
+              <div class="contact-form-wrap reveal">
+                <form id="contact-form" class="contact-form" novalidate>
+
+                  <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="user_name" placeholder="Your name" required />
+                  </div>
+
+                  <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="user_email" placeholder="your@email.com" required />
+                  </div>
+
+                  <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Write your message here..."
+                      required></textarea>
+                  </div>
+
+                  <button type="submit" class="btn-primary btn-full" id="submit-btn">
+                    <span id="btn-text"><i class="fas fa-paper-plane"></i>&nbsp; Send Message</span>
+                  </button>
+
+                  <p class="form-success" id="form-success" style="display:none;">
+                    <i class="fas fa-check-circle"></i> Message sent! I'll reply soon.
+                  </p>
+
+                </form>
+              </div>
+
+            </div>
+          </div>
+        </section>
+        <!-- ─────────────── FOOTER ─────────────── -->
+        <footer class="footer">
+          <div class="container">
+            <div class="footer-inner">
+              <span class="footer-brand">
+                <span class="brand-bracket">{</span>DHANA SINGH M<span class="brand-bracket">}</span>
+              </span>
+              <p class="footer-copy">© 2024 DHANA SINGH M · B.Sc CS with AI · PPG College</p>
+              <p class="footer-sub">Designed &amp; built with <i class="fas fa-heart" style="color:#f26d6d"></i> and <i
+                  class="fas fa-mug-hot"></i></p>
+            </div>
+          </div>
+        </footer>
+
+        <!-- Back to top -->
+        <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+          <i class="fas fa-chevron-up"></i>
+        </button>
+
+        <!-- EmailJS -->
+        <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+        <script>
+          (function () {
+            emailjs.init("FZE5rxySZXNfM3szc"); // your PUBLIC KEY
+          })();
+        </script>
+
+        <!-- Your JS -->
+        <script src="script.js"></script>
+
+</body>
+
+</html>
