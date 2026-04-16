@@ -1128,7 +1128,8 @@ em {
   box-shadow: 0 18px 50px rgba(0, 0, 0, .5), 0 0 50px rgba(245, 166, 35, .07);
 }
 
-/* Number watermark */
+/* Number watermark — supports both .project-number and .pc-number */
+.project-number,
 .pc-number {
   position: absolute;
   top: 18px;
@@ -1141,6 +1142,8 @@ em {
   pointer-events: none;
 }
 
+/* Icon wrap — supports both .project-icon-wrap and .pc-icon-wrap */
+.project-icon-wrap,
 .pc-icon-wrap {
   width: 50px;
   height: 50px;
@@ -1155,12 +1158,15 @@ em {
   transition: background .3s, transform .3s;
 }
 
+.project-card:hover .project-icon-wrap,
 .project-card:hover .pc-icon-wrap {
   background: var(--amber);
   color: #0c0f18;
   transform: scale(1.06);
 }
 
+/* Project body — supports both .project-body and .pc-content */
+.project-body h3,
 .pc-content h3 {
   font-family: var(--serif);
   font-size: 1.15rem;
@@ -1170,18 +1176,22 @@ em {
   color: var(--text-1);
 }
 
+.project-body p,
 .pc-content p {
   font-size: .86rem;
   color: var(--text-2);
   line-height: 1.75;
 }
 
+/* Tags — supports both .project-tags and .pc-tags */
+.project-tags,
 .pc-tags {
   display: flex;
   flex-wrap: wrap;
   gap: 7px;
 }
 
+.project-tags span,
 .pc-tags span {
   font-family: var(--mono);
   font-size: .68rem;
@@ -1192,12 +1202,18 @@ em {
   padding: 3px 10px;
 }
 
+/* ── Project links — the key fix ── */
+.project-links,
 .pc-footer {
   display: flex;
-  gap: 10px;
+  gap: 16px;
+  /* space between Code and Demo buttons */
   margin-top: auto;
+  flex-wrap: wrap;
 }
 
+/* Link buttons — supports both .project-link and .pc-link */
+.project-link,
 .pc-link {
   display: inline-flex;
   align-items: center;
@@ -1207,25 +1223,34 @@ em {
   color: var(--text-2);
   border: 1px solid var(--border);
   border-radius: 8px;
-  padding: 8px 15px;
+  padding: 9px 18px;
+  /* slightly more padding for better feel */
   transition: color .25s, border-color .25s, background .25s;
+  white-space: nowrap;
 }
 
+.project-link:hover,
 .pc-link:hover {
   color: var(--text-1);
   border-color: var(--border-h);
 }
 
+/* Accent (Demo) button */
+.project-link.primary,
 .pc-link-accent {
   color: var(--amber);
   border-color: var(--amber-border);
 }
 
+.project-link.primary:hover,
 .pc-link-accent:hover {
   background: var(--amber-dim);
+  color: var(--amber);
+  border-color: var(--amber);
 }
 
-/* Hover glow */
+/* Hover glow — supports both class names */
+.project-glow,
 .pc-hover-glow {
   position: absolute;
   inset: -2px;
@@ -1236,6 +1261,7 @@ em {
   transition: opacity .35s;
 }
 
+.project-card:hover .project-glow,
 .project-card:hover .pc-hover-glow {
   opacity: 1;
 }
@@ -1612,5 +1638,12 @@ em {
 
   .social-links {
     flex-direction: column;
+  }
+
+  /* Stack project links on very small screens */
+  .project-links,
+  .pc-footer {
+    flex-direction: row;
+    gap: 12px;
   }
 }
